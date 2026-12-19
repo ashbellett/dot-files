@@ -1,13 +1,10 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "cleanupPeriodDays": 14,
   "attribution": {
     "commit": "",
     "pr": "",
     "sessionUrl": false
-  },
-  "statusLine": {
-    "type": "command",
-    "command": "~/.claude/statusline.sh"
   },
   "permissions": {
     "deny": [
@@ -17,6 +14,11 @@
       "Read(~/.aws/**)"
     ]
   },
-"cleanupPeriodDays": 14,
-"agentPushNotifEnabled": true
+  "statusLine": {
+    "type": "command",
+    "command": "~/.claude/statusline.sh"
+  },
+  "skipWorkflowUsageWarning": true,
+  "agentPushNotifEnabled": true,
+  "switchModelsOnFlag": false
 }
